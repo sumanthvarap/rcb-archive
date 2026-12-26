@@ -1,0 +1,4 @@
+node_modules/
+ipl/
+ipl_json.zip
+.env
