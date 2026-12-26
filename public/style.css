@@ -536,6 +536,21 @@ ul.facts span { font-size: 12px; letter-spacing: 0.6px; color: var(--muted); tex
   font-size: 12.5px;
   color: var(--muted-2);
 }
+.foot-bottom {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 16px 20px 34px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  font-size: 11.5px;
+  letter-spacing: 0.4px;
+  color: var(--muted-2);
+}
+.foot-bottom .by a { color: var(--gold-soft); text-decoration: none; border-bottom: 1px solid rgba(227,178,60,0.35); }
+.foot-bottom .by a:hover { color: #fff; border-bottom-color: #fff; }
 .foot-h { font-size: 10.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin: 0 0 8px; }
 .foot p { margin: 0 0 8px; line-height: 1.65; }
 .foot a { color: var(--muted); text-decoration: underline; text-underline-offset: 2px; }
